@@ -1,0 +1,6 @@
+#FileLock
+#Thu Dec 31 12:29:34 CET 2026
+hostName=Tomas
+id=1a2cbdcc4125c8d2e6497a589c0e8fd478edab2437b
+method=file
+server=172.20.10.2\:63081

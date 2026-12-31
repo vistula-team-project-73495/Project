@@ -1,0 +1,13 @@
+edu\university\moviecollection\repository\MovieRepository.class
+edu\university\moviecollection\entity\Movie.class
+edu\university\moviecollection\controller\MovieController.class
+edu\university\moviecollection\dto\MovieResponse.class
+edu\university\moviecollection\exception\GlobalExceptionHandler.class
+edu\university\moviecollection\service\MovieService.class
+edu\university\moviecollection\dto\MovieRequest.class
+edu\university\moviecollection\dto\MovieStats.class
+edu\university\moviecollection\config\DataInitializer.class
+edu\university\moviecollection\exception\MovieNotFoundException.class
+edu\university\moviecollection\MovieCollectionApplication.class
+edu\university\moviecollection\exception\ApiError.class
+edu\university\moviecollection\entity\WatchStatus.class

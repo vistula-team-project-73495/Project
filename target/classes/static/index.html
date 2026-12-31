@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Movie Collection Manager dashboard">
+    <title>Movie Collection Manager</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<div class="app-shell">
+    <aside class="sidebar">
+        <a class="brand" href="#dashboard">
+            <span class="brand-mark">M</span>
+            <span>Movie<span>Vault</span></span>
+        </a>
+        <nav aria-label="Main navigation">
+            <button class="nav-item active" data-view="dashboard"><span>⌂</span>Dashboard</button>
+            <button class="nav-item" data-view="collection"><span>▤</span>My Collection</button>
+            <button class="nav-item" data-view="watched"><span>✓</span>Watched Movies</button>
+            <button class="nav-item" data-view="watchlist"><span>◷</span>Watchlist</button>
+            <button class="nav-item" data-action="add"><span>＋</span>Add Movie</button>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="avatar">MC</div>
+            <div><strong>My Collection</strong><small>Personal library</small></div>
+        </div>
+    </aside>
+
+    <main>
+        <header class="topbar">
+            <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation">☰</button>
+            <div>
+                <p class="eyebrow">PERSONAL CINEMA SPACE</p>
+                <h1 id="pageTitle">Dashboard</h1>
+            </div>
+            <button class="primary-button" data-action="add">＋ Add Movie</button>
+        </header>
+
+        <section id="dashboardView" class="view active">
+            <div class="welcome-card">
+                <div>
+                    <p class="eyebrow">YOUR COLLECTION AT A GLANCE</p>
+                    <h2>Welcome to your movie vault</h2>
+                    <p>Track every film you've watched and every story still waiting for you.</p>
+                </div>
+                <div class="welcome-art" aria-hidden="true">▶</div>
+            </div>
+
+            <div id="statsGrid" class="stats-grid"></div>
+
+            <div class="section-heading">
+                <div><p class="eyebrow">LATEST ADDITIONS</p><h2>Recently added</h2></div>
+                <button class="text-button" data-view-link="collection">View full collection →</button>
+            </div>
+            <div id="recentMovies" class="movie-grid"></div>
+
+            <div class="section-heading collection-heading">
+                <div><p class="eyebrow">YOUR LIBRARY</p><h2>Collection overview</h2></div>
+            </div>
+            <div id="dashboardCollection" class="movie-grid"></div>
+        </section>
+
+        <section id="collectionView" class="view">
+            <div class="toolbar">
+                <label class="search-box">
+                    <span>⌕</span>
+                    <input id="searchInput" type="search" placeholder="Search movies by title...">
+                </label>
+                <select id="genreFilter" aria-label="Filter by genre"><option value="">All genres</option></select>
+                <select id="statusFilter" aria-label="Filter by watched status">
+                    <option value="">All statuses</option>
+                    <option value="WATCHED">Watched</option>
+                    <option value="UNWATCHED">Watchlist</option>
+                </select>
+                <select id="sortFilter" aria-label="Sort movies">
+                    <option value="added">Recently added</option>
+                    <option value="title">Title A–Z</option>
+                    <option value="year">Release year</option>
+                    <option value="rating">Rating</option>
+                </select>
+            </div>
+            <div id="collectionGrid" class="movie-grid"></div>
+            <div id="emptyState" class="empty-state" hidden>
+                <span>🎬</span><h2>No movies found</h2><p>Try a different search or add a movie to your collection.</p>
+            </div>
+        </section>
+
+        <section id="watchedView" class="view">
+            <div id="watchedGrid" class="movie-grid"></div>
+        </section>
+
+        <section id="watchlistView" class="view">
+            <div id="watchlistGrid" class="movie-grid"></div>
+        </section>
+    </main>
+</div>
+
+<div id="movieModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+        <button class="icon-button modal-close" aria-label="Close dialog">×</button>
+        <p class="eyebrow">BUILD YOUR COLLECTION</p>
+        <h2 id="modalTitle">Add movie</h2>
+        <form id="movieForm">
+            <input type="hidden" id="movieId">
+            <div class="form-grid">
+                <label class="wide">Title<input id="title" required maxlength="255" placeholder="Movie title"></label>
+                <label>Genre<input id="genre" required maxlength="100" placeholder="e.g. Drama"></label>
+                <label>Release year<input id="releaseYear" type="number" required min="1888" max="2100" placeholder="2024"></label>
+                <label>Director<input id="director" required maxlength="255" placeholder="Director name"></label>
+                <label>Duration (minutes)<input id="durationMinutes" type="number" required min="1" placeholder="120"></label>
+                <label>Personal rating (1–10)<input id="personalRating" type="number" required min="1" max="10" placeholder="8"></label>
+                <label>Watched status<select id="status" required><option value="UNWATCHED">Unwatched</option><option value="WATCHED">Watched</option></select></label>
+                <label class="wide">Description<textarea id="description" required maxlength="2000" rows="4" placeholder="What is this movie about?"></textarea></label>
+            </div>
+            <div id="formErrors" class="form-errors" role="alert"></div>
+            <div class="modal-actions">
+                <button type="button" class="secondary-button modal-close">Cancel</button>
+                <button type="submit" class="primary-button">Save Movie</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="detailsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="detailsTitle" hidden>
+    <div class="modal-panel details-panel">
+        <button class="icon-button details-close" aria-label="Close details">×</button>
+        <div id="detailsContent"></div>
+    </div>
+</div>
+
+<div id="toast" class="toast" role="status"></div>
+<script src="/js/app.js"></script>
+</body>
+</html>

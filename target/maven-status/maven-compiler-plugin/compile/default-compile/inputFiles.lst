@@ -1,0 +1,13 @@
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\config\DataInitializer.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\controller\MovieController.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\dto\MovieResponse.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\exception\ApiError.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\service\MovieService.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\repository\MovieRepository.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\dto\MovieRequest.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\dto\MovieStats.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\exception\GlobalExceptionHandler.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\entity\WatchStatus.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\exception\MovieNotFoundException.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\entity\Movie.java
+C:\Users\tomas\OneDrive\Desktop\MovieCollectionManager\src\main\java\edu\university\moviecollection\MovieCollectionApplication.java
