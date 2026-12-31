@@ -97,10 +97,9 @@ mvn clean test
 
 ## Team members
 
-- Team Member 1: [Name and contribution]
-- Team Member 2: [Name and contribution]
+- Team Member 1: [Tomas Parusov 73495]
+- Team Member 2: [Daniyar Tolubaev 73588]
 
 ## Repository and deployment
 
-- GitHub repository: [Repository URL placeholder]
-- Deployment URL: [Deployment URL placeholder]
+- **GitHub repository:** https://github.com/vistula-team-project-73495/Project
